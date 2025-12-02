@@ -5,6 +5,8 @@ export async function createActivityController(req: Request, res: Response) {
   try {
     const { userId, type, metadata, date, role } = req.body;
 
+
+    
     if (!userId || !type || !role) {
       return res.status(400).json({ error: 'Missing required fields: userId, type, role' });
     }
